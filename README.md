@@ -7,6 +7,7 @@
 </p>
 
 <p align="center">
+  <a href="https://ronenmars.com"><img src="https://img.shields.io/badge/ronenmars.com-1E1E2E?style=flat&logo=googlechrome&logoColor=white" alt="Website"></a>
   <a href="https://il.linkedin.com/in/ronen-mars"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0id2hpdGUiPjxwYXRoIGQ9Ik0yMC40NSAyMC40NWgtMy41NnYtNS41N2MwLTEuMzMtLjAyLTMuMDQtMS44NS0zLjA0LTEuODUgMC0yLjE0IDEuNDUtMi4xNCAyLjk0djUuNjdIOS4zNFY5aDMuNDJ2MS41NmguMDVjLjQ4LS45IDEuNjQtMS44NSAzLjM3LTEuODUgMy42IDAgNC4yNyAyLjM3IDQuMjcgNS40NnY2LjI4ek01LjM0IDcuNDNhMi4wNyAyLjA3IDAgMTEwLTQuMTMgMi4wNyAyLjA3IDAgMDEwIDQuMTN6TTcuMTIgMjAuNDVIMy41NVY5aDMuNTd2MTEuNDV6Ii8+PC9zdmc+" alt="LinkedIn"></a>
   <a href="mailto:ronenmars@gmail.com"><img src="https://img.shields.io/badge/Gmail-EA4335?style=flat&logo=gmail&logoColor=white" alt="Gmail"></a>
   <img src="https://komarev.com/ghpvc/?username=RonenMars&color=blue&style=flat&label=Profile+Views" alt="Profile views">
