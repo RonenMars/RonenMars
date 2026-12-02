@@ -141,7 +141,7 @@ Beyond developer tools, I also enjoy building small, practical automations that 
 ---
 
 <p>
-  <img align="left" height="180" src="https://github-stats-card.ronenmars.workers.dev" alt="A few numbers I'm proud of">
+  <img align="left" height="180" src="https://github-stats-card.ronenmars.workers.dev/?v=2" alt="A few numbers I'm proud of">
   <img align="right" height="180" src="https://github-stats-card.ronenmars.workers.dev/langs?v=3" alt="What I write in">
 </p>
 <br clear="both">
